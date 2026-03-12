@@ -1,0 +1,846 @@
+{
+  "info": {
+    "_postman_id": "a8d98d76-6ad3-4b40-b983-aed780879a22",
+    "name": "Tests API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "44307508",
+    "_collection_link": "https://go.postman.co/collection/44307508-a8d98d76-6ad3-4b40-b983-aed780879a22?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "GET - Lister tout le monde",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://glowing-zebra-7465xwjwgj9fxx4v-3000.app.github.dev/personnes",
+          "protocol": "https",
+          "host": [
+            "glowing-zebra-7465xwjwgj9fxx4v-3000",
+            "app",
+            "github",
+            "dev"
+          ],
+          "path": [
+            "personnes"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "GET - Lister tout le monde",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://glowing-zebra-7465xwjwgj9fxx4v-3000.app.github.dev/personnes",
+              "protocol": "https",
+              "host": [
+                "glowing-zebra-7465xwjwgj9fxx4v-3000",
+                "app",
+                "github",
+                "dev"
+              ],
+              "path": [
+                "personnes"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Thu, 12 Mar 2026 15:29:21 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "144"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-cache,no-store"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"90-+LxZC6+8x/54Jm8wjEsZt+zr+gQ\""
+            },
+            {
+              "key": "Expires",
+              "value": "Thu, 01 Jan 1970 00:00:00 GMT"
+            },
+            {
+              "key": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "key": "Set-Cookie",
+              "value": ".Tunnels.Relay.WebForwarding.Cookies=CfDJ8NJJuTEdEi5KqensronCVW1S2rKs7IIPfrS52M6liqXyNzaCfpAjx5kKYr_gecdbKLNhON0den1xeKyAqbQldSfXEKvs1j3DXiFsxMjCU3JfMIv191ImhV0-7UThXEmMK9lhB6799jUNvArAJbhWSxxq--9bDTVgCTvweku5mJwpuD4pTg2hC8uwRWBQpW-SeYGbWNtDtLxYDZMKF0B2OMhTjlipzRAIPC8pOEB-4dqJM52ca60Bk9cr31CoSgIWct2YnupSqXvevadIkF-2LEWJ1qQndbPAM9Z1IkoTRZVCrQ49bxh3Mng7FtHUkrB0RaM6QOoTHeTSXNB1ZVpDYzIK6w0mNkNwzpLQuiIei7e4_OvlVy-zsuJFMvBT7dCFwlVyXJVYTM0VjSeo60BiUljgJXMYskTRcn-3QC6x-GnvUg7NB746g5IG5HwKqbY2Z9GPGEHeFujaGhr1U_1-477cePKVaNXSVw5B_QoKQ3UGyp5nkq2V-dNx7Sg6GJ-gPCKZTu3HMwBYbZv6npF-qoqLfEa2w2JKAG5QJ7kz0BXbNjB1j6qSzE8R81oiR8m3ltXSTuoyamxgReWFKJrqKQ4YNLx3wr9un80Mw3mYSLzcY_n6z4GnSyqhLXEQmC5SCaNQylAqgvLdNLZGlSh-YWTSKWRsQkFNb9e7r6XCYAiVFyDgLIiXWMW-Owcx_EtX9OZaQz7OJIV61lKSjS3AbqLtcW5mEys9IJdBY8iDm9RuuLcu-D5eMTCczJoOd8i_RJ8xg9Mq4Ef1M4be1Nf9aeL93ySdLvKd8OvKU8_2InmbzyzB_8eu-NTxQRywTvAhD0JaWT-ZL_-iD5h6oqffUVw4HNDosr3jMsah9M4YxNraL4SsWBUyIz7vcUN4H0ka-oBesKBJTZlhQgAVU7P4J8otNiPSR8D_ag6_RcfVQOtt3yIISU7ezePuh3JZK1JnOaDXvPK9DnCJbiq59eyy3AfMYWBDqlLYDPgiZNI0wDMY; path=/; secure; samesite=none; Partitioned"
+            },
+            {
+              "key": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "key": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "key": "RateLimit-Limit",
+              "value": "HttpRequestRatePerPort:1500/m"
+            },
+            {
+              "key": "RateLimit-Limit",
+              "value": "HttpRequestRatePerPort:1500/m"
+            },
+            {
+              "key": "RateLimit-Remaining",
+              "value": "HttpRequestRatePerPort:1499"
+            },
+            {
+              "key": "RateLimit-Remaining",
+              "value": "HttpRequestRatePerPort:1499"
+            },
+            {
+              "key": "RateLimit-Reset",
+              "value": "HttpRequestRatePerPort:31s"
+            },
+            {
+              "key": "RateLimit-Reset",
+              "value": "HttpRequestRatePerPort:48s"
+            },
+            {
+              "key": "X-Report-Abuse",
+              "value": "https://msrc.microsoft.com/report/abuse"
+            },
+            {
+              "key": "X-Report-Abuse",
+              "value": "https://msrc.microsoft.com/report/abuse"
+            },
+            {
+              "key": "x-ms-ratelimit-limit",
+              "value": ""
+            },
+            {
+              "key": "x-ms-ratelimit-remaining",
+              "value": ""
+            },
+            {
+              "key": "x-ms-ratelimit-used",
+              "value": "1"
+            },
+            {
+              "key": "x-ms-ratelimit-reset",
+              "value": ""
+            },
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "vssaas-request-id",
+              "value": "68b6e8a6-cc1e-4dae-a5fd-18ab7c656c62"
+            },
+            {
+              "key": "Strict-Transport-Security",
+              "value": "max-age=31536000; includeSubDomains"
+            },
+            {
+              "key": "x-served-by",
+              "value": "tunnels-prod-rel-use-v3-cluster"
+            },
+            {
+              "key": "X-Robots-Tag",
+              "value": "noindex, nofollow"
+            },
+            {
+              "key": "Referrer-Policy",
+              "value": "same-origin"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"success\",\n    \"data\": [\n        {\n            \"id\": 1,\n            \"nom\": \"Bob\",\n            \"adresse\": null\n        },\n        {\n            \"id\": 2,\n            \"nom\": \"Alice\",\n            \"adresse\": null\n        },\n        {\n            \"id\": 3,\n            \"nom\": \"Charlie\",\n            \"adresse\": null\n        }\n    ]\n}"
+        }
+      ]
+    },
+    {
+      "name": "Ajouter une personne (avec adresse)",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nom\": \"Khaled\",\r\n  \"adresse\": \"Sousse, Tunisie\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://glowing-zebra-7465xwjwgj9fxx4v-3000.app.github.dev/personnes",
+          "protocol": "https",
+          "host": [
+            "glowing-zebra-7465xwjwgj9fxx4v-3000",
+            "app",
+            "github",
+            "dev"
+          ],
+          "path": [
+            "personnes"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Ajouter une personne (avec adresse)",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"nom\": \"Khaled\",\r\n  \"adresse\": \"Sousse, Tunisie\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://glowing-zebra-7465xwjwgj9fxx4v-3000.app.github.dev/personnes",
+              "protocol": "https",
+              "host": [
+                "glowing-zebra-7465xwjwgj9fxx4v-3000",
+                "app",
+                "github",
+                "dev"
+              ],
+              "path": [
+                "personnes"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Thu, 12 Mar 2026 15:30:21 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "37"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-cache,no-store"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"25-7EsFiWNxWUugt8430SxysP289+E\""
+            },
+            {
+              "key": "Expires",
+              "value": "Thu, 01 Jan 1970 00:00:00 GMT"
+            },
+            {
+              "key": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "key": "Set-Cookie",
+              "value": ".Tunnels.Relay.WebForwarding.Cookies=CfDJ8NJJuTEdEi5KqensronCVW3xML9oSly2CStEtsEOY8mmZeuxTPP4Q5dfhe2FwcVlkrq39PEVQONxhwx2LMJ4u8HUCBfzlv1Tveg8D0bSgw3LfUxAtaLn4H-no7RsNJ3i8S9sikcezaw2h7CZ0gu37m049nB16B6ADEcx2KfFC5DGoDcV_olQnlSkulpzN7rB56XBnBRom5lahM_nujmygTZafHxwz3IMQr6hmVzSdc8Ga_IT_Udfr_e2Z-rLnkSflOLXS2d05ZfFOxkdcN4UlUDDuVCVl2fZYBOROaLviNDysSuM1H5cKMCYlC1LNZex4-qi-MU__HmUSCMCgbnABWLM8hGsjgOXlhnL8Pr92JripX9BrjF5mGyu2sLQJtcqT-1DHEJewBJxh7d4ysbePaOAVndaRTqTzQ8xL7xIpbzrpq315WcnE_rVFuhW3tUAKyQn6o6ST0IP9w-7yIimeXBep9MVtd4s06rcIJecUdXIcjKXloph7ht9LBEMAXR5_Qm6ANWf61sJiYNorafsNlkioQy6MHctoQSs0Wg8sMK3klMZcXRRzd4B1eyntzTiiQxGdZJS86chYFrP541fom8g-8yaFPsUgWtqDcuBQTi1HJsg9KXQp0jcJO3uU2NUEoRaNhU9Sw9mqaYI3te6G_-yGOIY2GQaq0lOlOKncZqVOQwuKk2eIThHtPT5C97R3b-cDJ1mvRXXhGsQ3Qq4xath0dYHZoSTSxoIr9gE8xi1lucjM7J5FVC8didgzrwA1AOWvq-fU-BYDibibo_Yqi848me4l3LCjm_qSVqPQhlcbvHTP7NwxVPxFG0636IMAdLOT6TigJKma04xpu7tBwtbew09P2ZQ_UjseDt72TDe0jT6ZC57IEQGWXnJR9oMNXfuNoxLuOgCZP2oD7p2QcrLj_ilQEq_xiu9GpNKmyrE4jkn37iIWDACZb5VvJtn7o7NHdFebOrHiFpK0I2wAdZYf_WVeKEqDS5hamHyCZtM; path=/; secure; samesite=none; Partitioned"
+            },
+            {
+              "key": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "key": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "key": "RateLimit-Limit",
+              "value": "HttpRequestRatePerPort:1500/m"
+            },
+            {
+              "key": "RateLimit-Limit",
+              "value": "HttpRequestRatePerPort:1500/m"
+            },
+            {
+              "key": "RateLimit-Remaining",
+              "value": "HttpRequestRatePerPort:1499"
+            },
+            {
+              "key": "RateLimit-Remaining",
+              "value": "HttpRequestRatePerPort:1499"
+            },
+            {
+              "key": "RateLimit-Reset",
+              "value": "HttpRequestRatePerPort:43s"
+            },
+            {
+              "key": "RateLimit-Reset",
+              "value": "HttpRequestRatePerPort:39s"
+            },
+            {
+              "key": "X-Report-Abuse",
+              "value": "https://msrc.microsoft.com/report/abuse"
+            },
+            {
+              "key": "X-Report-Abuse",
+              "value": "https://msrc.microsoft.com/report/abuse"
+            },
+            {
+              "key": "x-ms-ratelimit-limit",
+              "value": ""
+            },
+            {
+              "key": "x-ms-ratelimit-remaining",
+              "value": ""
+            },
+            {
+              "key": "x-ms-ratelimit-used",
+              "value": "1"
+            },
+            {
+              "key": "x-ms-ratelimit-reset",
+              "value": ""
+            },
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "vssaas-request-id",
+              "value": "64b09efd-c146-49d7-acbf-502bb50e865e"
+            },
+            {
+              "key": "Strict-Transport-Security",
+              "value": "max-age=31536000; includeSubDomains"
+            },
+            {
+              "key": "x-served-by",
+              "value": "tunnels-prod-rel-use-v3-cluster"
+            },
+            {
+              "key": "X-Robots-Tag",
+              "value": "noindex, nofollow"
+            },
+            {
+              "key": "Referrer-Policy",
+              "value": "same-origin"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"success\",\n    \"data\": {\n        \"id\": 5\n    }\n}"
+        }
+      ]
+    },
+    {
+      "name": "Récupérer une personne précise",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://glowing-zebra-7465xwjwgj9fxx4v-3000.app.github.dev/personnes/4",
+          "protocol": "https",
+          "host": [
+            "glowing-zebra-7465xwjwgj9fxx4v-3000",
+            "app",
+            "github",
+            "dev"
+          ],
+          "path": [
+            "personnes",
+            "4"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Récupérer une personne précise",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://glowing-zebra-7465xwjwgj9fxx4v-3000.app.github.dev/personnes/4",
+              "protocol": "https",
+              "host": [
+                "glowing-zebra-7465xwjwgj9fxx4v-3000",
+                "app",
+                "github",
+                "dev"
+              ],
+              "path": [
+                "personnes",
+                "4"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Thu, 12 Mar 2026 15:30:35 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "21"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"15-ga8EF/lp+ThIsc8w/OHbk4hPrME\""
+            },
+            {
+              "key": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "key": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "key": "RateLimit-Limit",
+              "value": "HttpRequestRatePerPort:1500/m"
+            },
+            {
+              "key": "RateLimit-Limit",
+              "value": "HttpRequestRatePerPort:1500/m"
+            },
+            {
+              "key": "RateLimit-Remaining",
+              "value": "HttpRequestRatePerPort:1499"
+            },
+            {
+              "key": "RateLimit-Remaining",
+              "value": "HttpRequestRatePerPort:1499"
+            },
+            {
+              "key": "RateLimit-Reset",
+              "value": "HttpRequestRatePerPort:30s"
+            },
+            {
+              "key": "RateLimit-Reset",
+              "value": "HttpRequestRatePerPort:50s"
+            },
+            {
+              "key": "X-Report-Abuse",
+              "value": "https://msrc.microsoft.com/report/abuse"
+            },
+            {
+              "key": "X-Report-Abuse",
+              "value": "https://msrc.microsoft.com/report/abuse"
+            },
+            {
+              "key": "x-ms-ratelimit-limit",
+              "value": ""
+            },
+            {
+              "key": "x-ms-ratelimit-remaining",
+              "value": ""
+            },
+            {
+              "key": "x-ms-ratelimit-used",
+              "value": "1"
+            },
+            {
+              "key": "x-ms-ratelimit-reset",
+              "value": ""
+            },
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "vssaas-request-id",
+              "value": "c28ebc7f-da6e-4a66-8e2d-0d439600b7e8"
+            },
+            {
+              "key": "Strict-Transport-Security",
+              "value": "max-age=31536000; includeSubDomains"
+            },
+            {
+              "key": "x-served-by",
+              "value": "tunnels-prod-rel-use-v3-cluster"
+            },
+            {
+              "key": "X-Robots-Tag",
+              "value": "noindex, nofollow"
+            },
+            {
+              "key": "Referrer-Policy",
+              "value": "same-origin"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"success\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "PUT - Modifier une personne",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nom\": \"Blel\",\r\n  \"adresse\": \"Monastir, Tunisie\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://glowing-zebra-7465xwjwgj9fxx4v-3000.app.github.dev/personnes/4",
+          "protocol": "https",
+          "host": [
+            "glowing-zebra-7465xwjwgj9fxx4v-3000",
+            "app",
+            "github",
+            "dev"
+          ],
+          "path": [
+            "personnes",
+            "4"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "PUT - Modifier une personne",
+          "originalRequest": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"nom\": \"Khaled\",\r\n  \"adresse\": \"Tunis, Tunisie\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://glowing-zebra-7465xwjwgj9fxx4v-3000.app.github.dev/personnes/4",
+              "protocol": "https",
+              "host": [
+                "glowing-zebra-7465xwjwgj9fxx4v-3000",
+                "app",
+                "github",
+                "dev"
+              ],
+              "path": [
+                "personnes",
+                "4"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Thu, 12 Mar 2026 15:31:07 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "21"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-cache,no-store"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"15-ga8EF/lp+ThIsc8w/OHbk4hPrME\""
+            },
+            {
+              "key": "Expires",
+              "value": "Thu, 01 Jan 1970 00:00:00 GMT"
+            },
+            {
+              "key": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "key": "Set-Cookie",
+              "value": ".Tunnels.Relay.WebForwarding.Cookies=CfDJ8NJJuTEdEi5KqensronCVW28qCeD9jsewxNd_kRgdfNqfHRJY2uY8N5Mzxsytdv0UVOyvRMs8zsaYIbNW_IpuhPi_exQsU6nJTtxWJ963TeDMBrCG9Q21hHnuO3jD97kizMusUovTmV7rwwRfjM2_mkjLr6WXvrUga_RKGLRhm7dwF_mLsK0PBbVr_Q1H0El5wkL77iEXaGXUkUbzB5eQbMDoMz89P0G-LUL62OqXgBXNMHxmAjL47x6ZLa8UhMP8QZbZYQy9YF126KpVoKwtUgT3FmnG6j968EALkM4hBrfYcY8o23MOzVDD-0-jmVFdOwa3B_N9sQs1hpyHT9z9VxWH0Dg4k1IS6-p4SkedlU-O9GaI-i30-w2fjSMES1N8tRTT-Dp-pNvQ-MtqcF5vOWYQBwifgH5lhDoMHbJ5sIjy6t2qhdG3_B6sfIOnz97_svKoaRyCzwJ_h4BffXEimzI_iN8KT8eZ-mQAPKSPPLy-usICNQyvKdt2TF14kgT_UwCu4qzw27apv-TXPQD-KzDO95Mxc8onkT2BhijdAg9AeCBkbDv0PxoVc4pVqHfYcGVH0tZ_QMCjv6AXeGx0bicpTshaAMZ7lNgzYfrIhQZSdq59A2MfWN0afloKp6E_KPL_xyg96lDe-kjA1wVSwVKpxoKzxiLwakjp6qyR8L4uO8E-8mxyyEJccs4I-9KObCDZCt8vf64yaQIWLT8HbchqZIXpnJz2UuUsS1kJlmAFwCGA8S-1j68VBqmvSR6E5F6x6-VettfQIBTDI20KFrwV_s6RLoU58w_RkWx1rJ4TuKYI1DiQw_KVAoFbHVF-iWmRGQoMt_hULs9D5iHA5zzFjuFJRpFwyl3GCWOb9srJU7c6pJhXJ-_oktIPO08mEmjCCaNVBK-E91aA4Dl80ZABvCl7uECsK3fVbQ7VHb7wNuJ99deQCeXCuF2Bdn6oJwse5HaobhZV-0iHtMkHoLGLea9HUktSuhTLWrd0S7D; path=/; secure; samesite=none; Partitioned"
+            },
+            {
+              "key": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "key": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "key": "RateLimit-Limit",
+              "value": "HttpRequestRatePerPort:1500/m"
+            },
+            {
+              "key": "RateLimit-Limit",
+              "value": "HttpRequestRatePerPort:1500/m"
+            },
+            {
+              "key": "RateLimit-Remaining",
+              "value": "HttpRequestRatePerPort:1499"
+            },
+            {
+              "key": "RateLimit-Remaining",
+              "value": "HttpRequestRatePerPort:1499"
+            },
+            {
+              "key": "RateLimit-Reset",
+              "value": "HttpRequestRatePerPort:39s"
+            },
+            {
+              "key": "RateLimit-Reset",
+              "value": "HttpRequestRatePerPort:56s"
+            },
+            {
+              "key": "X-Report-Abuse",
+              "value": "https://msrc.microsoft.com/report/abuse"
+            },
+            {
+              "key": "X-Report-Abuse",
+              "value": "https://msrc.microsoft.com/report/abuse"
+            },
+            {
+              "key": "x-ms-ratelimit-limit",
+              "value": ""
+            },
+            {
+              "key": "x-ms-ratelimit-remaining",
+              "value": ""
+            },
+            {
+              "key": "x-ms-ratelimit-used",
+              "value": "1"
+            },
+            {
+              "key": "x-ms-ratelimit-reset",
+              "value": ""
+            },
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "vssaas-request-id",
+              "value": "f8c8b903-c138-4e8c-bb4d-a025106dcc71"
+            },
+            {
+              "key": "Strict-Transport-Security",
+              "value": "max-age=31536000; includeSubDomains"
+            },
+            {
+              "key": "x-served-by",
+              "value": "tunnels-prod-rel-use-v3-cluster"
+            },
+            {
+              "key": "X-Robots-Tag",
+              "value": "noindex, nofollow"
+            },
+            {
+              "key": "Referrer-Policy",
+              "value": "same-origin"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"success\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "DELETE - Supprimer une personne",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "https://glowing-zebra-7465xwjwgj9fxx4v-3000.app.github.dev/personnes/4",
+          "protocol": "https",
+          "host": [
+            "glowing-zebra-7465xwjwgj9fxx4v-3000",
+            "app",
+            "github",
+            "dev"
+          ],
+          "path": [
+            "personnes",
+            "4"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "DELETE - Supprimer une personne",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "https://glowing-zebra-7465xwjwgj9fxx4v-3000.app.github.dev/personnes/4",
+              "protocol": "https",
+              "host": [
+                "glowing-zebra-7465xwjwgj9fxx4v-3000",
+                "app",
+                "github",
+                "dev"
+              ],
+              "path": [
+                "personnes",
+                "4"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Date",
+              "value": "Thu, 12 Mar 2026 15:31:18 GMT"
+            },
+            {
+              "key": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "key": "Content-Length",
+              "value": "21"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "ETag",
+              "value": "W/\"15-ga8EF/lp+ThIsc8w/OHbk4hPrME\""
+            },
+            {
+              "key": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "key": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "key": "RateLimit-Limit",
+              "value": "HttpRequestRatePerPort:1500/m"
+            },
+            {
+              "key": "RateLimit-Limit",
+              "value": "HttpRequestRatePerPort:1500/m"
+            },
+            {
+              "key": "RateLimit-Remaining",
+              "value": "HttpRequestRatePerPort:1499"
+            },
+            {
+              "key": "RateLimit-Remaining",
+              "value": "HttpRequestRatePerPort:1499"
+            },
+            {
+              "key": "RateLimit-Reset",
+              "value": "HttpRequestRatePerPort:57s"
+            },
+            {
+              "key": "RateLimit-Reset",
+              "value": "HttpRequestRatePerPort:24s"
+            },
+            {
+              "key": "X-Report-Abuse",
+              "value": "https://msrc.microsoft.com/report/abuse"
+            },
+            {
+              "key": "X-Report-Abuse",
+              "value": "https://msrc.microsoft.com/report/abuse"
+            },
+            {
+              "key": "x-ms-ratelimit-limit",
+              "value": "1500"
+            },
+            {
+              "key": "x-ms-ratelimit-remaining",
+              "value": "1496"
+            },
+            {
+              "key": "x-ms-ratelimit-used",
+              "value": "4"
+            },
+            {
+              "key": "x-ms-ratelimit-reset",
+              "value": "0"
+            },
+            {
+              "key": "X-Powered-By",
+              "value": "Express"
+            },
+            {
+              "key": "vssaas-request-id",
+              "value": "64f1ef51-b000-4222-abe5-ee62c612cf64"
+            },
+            {
+              "key": "Strict-Transport-Security",
+              "value": "max-age=31536000; includeSubDomains"
+            },
+            {
+              "key": "x-served-by",
+              "value": "tunnels-prod-rel-use-v3-cluster"
+            },
+            {
+              "key": "X-Robots-Tag",
+              "value": "noindex, nofollow"
+            },
+            {
+              "key": "Referrer-Policy",
+              "value": "same-origin"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"success\"\n}"
+        }
+      ]
+    }
+  ]
+}
